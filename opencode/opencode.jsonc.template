@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": "notify",
+  "share": "manual",
+  "snapshot": true,
+  "formatter": true,
+  "lsp": true,
+  "compaction": { "auto": true, "tail_turns": 15 },
+  "mcp": {
+    "agy-fast": {
+      "type": "local",
+      "command": ["@@NODE@@", "@@AGY_FAST_MCP@@", "--tools", "batch_search,quick_outline,read_slices"],
+      "enabled": @@AGY_ENABLED@@,
+      "env": { "AGY_FAST_SEARCH_ENGINE": "auto" }
+    },
+    "opencode-memory": {
+      "type": "local",
+      "command": ["@@PYTHON@@", "@@HOME@@/.config/opencode/memory/memory_mcp.py"],
+      "enabled": true
+    }
+  }
+}

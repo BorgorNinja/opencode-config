@@ -1,0 +1,15 @@
+# NEVER commit secrets or local state
+auth.json
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+package-lock.json
+bun.lock
+__pycache__/
+*.pyc
+.sleepytoken/
+sleepytoken/
+.env
+*.pem
+opencode.jsonc
